@@ -1,5 +1,5 @@
 import React from "react";
-import IdCard from "./IdCard";
+import IdCard from "./idcard";
 import people from "../data/people";
 
 function CardList() {
